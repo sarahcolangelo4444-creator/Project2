@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Contact | The Style Edit</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Header and Navigation -->
+    <header>
+        <nav class="navbar md:navbar-expand" aria-label="Main navigation">
+            <div class="container-fluid site-nav">
+
+                <a class="navbar-brand" href="index.html">
+                    The Curated Closet. 
+                </a>
+
+                <div class="nav-actions">
+
+                    <button id="themeBtn" aria-pressed="false">
+                        Dark mode
+                    </button>
+
+                    <span role="status">
+                        Saved: <span id="savedCount">0</span>
+                    </span>
+
+                    <button
+                        id="menuBtn"
+                        class="btn-icon navbar-toggler"
+                        type="button"
+                        data-bs-toggle="drawer"
+                        data-bs-target="#navbarNav"
+                        aria-controls="navbarNav"
+                        aria-expanded="false">
+                        Menu
+                    </button>
+
+                </div>
+
+                <!-- Mobile Navigation Drawer -->
+                <dialog
+                    class="drawer drawer-end"
+                    id="navbarNav"
+                    aria-labelledby="menuTitle">
+
+                    <div class="drawer-header">
+
+                        <h2 class="drawer-title" id="menuTitle">
+                            Menu
+                        </h2>
+
+                        <button
+                            type="button"
+                            class="btn-close"
+                            data-bs-dismiss="drawer"
+                            aria-label="Close">
+                        </button>
+
+                    </div>
+
+                    <div class="drawer-body">
+                        <ul class="navbar-nav">
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">
+                                    Explore
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="detail.html">
+                                    Details
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a
+                                    class="nav-link"
+                                    aria-current="page"
+                                    href="contact.html">
+                                    Contact
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+
+                </dialog>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <section class="contact">
+
+            <p class="eyebrow">LET’S CONNECT</p>
+
+            <h1>Get in touch.</h1>
+
+            <p class="lead">
+                Questions about the collection? Send a demo inquiry below.
+            </p>
+
+            <!-- Contact Form -->
+            <form id="contactForm" class="panel">
+
+                <div class="row g-9">
+
+                    <!-- First Name -->
+                    <div class="col-12 md:col-6 form-field">
+
+                        <label for="firstName" class="form-label">
+                            First name
+                        </label>
+
+                        <input
+                            id="firstName"
+                            class="form-control"
+                            type="text"
+                            required>
+
+                    </div>
+
+                    <!-- Last Name -->
+                    <div class="col-12 md:col-6 form-field">
+
+                        <label for="lastName" class="form-label">
+                            Last name
+                        </label>
+
+                        <input
+                            id="lastName"
+                            class="form-control"
+                            type="text"
+                            required>
+
+                    </div>
+
+                    <!-- Email Address -->
+                    <div class="col-12 md:col-6 form-field">
+
+                        <label for="email" class="form-label">
+                            Email
+                        </label>
+
+                        <input
+                            id="email"
+                            class="form-control"
+                            type="email"
+                            required>
+
+                    </div>
+
+                    <!-- Inquiry Topic -->
+                    <div class="col-12 md:col-6 form-field">
+
+                        <label for="topic">Topic</label>
+
+                        <select
+                            id="topic"
+                            class="form-control"
+                            required>
+
+                            <option value="">Choose a topic</option>
+                            <option>Product inquiry</option>
+                            <option>Styling advice</option>
+                            <option>Other</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Message -->
+                    <div class="col-12 form-field">
+
+                        <label for="message">Message</label>
+
+                        <textarea
+                            id="message"
+                            class="form-control"
+                            rows="5"
+                            maxlength="500"
+                            aria-describedby="counter"
+                            required></textarea>
+
+                        <p id="counter" role="status">
+                            0 / 500 characters
+                        </p>
+
+                    </div>
+
+                    <!-- Consent Checkbox -->
+                    <div class="col-12">
+
+                        <input
+                            type="checkbox"
+                            id="consent"
+                            class="check"
+                            required>
+
+                        <label for="consent">
+                            I agree to be contacted.
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <!-- Submit Button -->
+                <button
+                    class="btn-solid theme-primary mt-4"
+                    type="submit">
+                    Send
+                </button>
+
+                <!-- Confirmation Message -->
+                <p id="confirmation" role="status"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="container footer-flex">
+
+            <strong>The Curated Closet</strong>
+
+            <span>© 2026 · CCT360 - Sarah Colangelo</span>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
