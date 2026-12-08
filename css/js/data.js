@@ -1,11 +1,11 @@
 const items = [
   {
     "id": 1,
-    "title": "The Everyday Blazer",
+    "title": " Classic Everyday Blazer",
     "category": "Outerwear",
     "description": "Tailored layers for work or weekends.",
     "image": "images/item-1.svg",
-    "alt": "Illustration of the everyday blazer",
+    "alt": "Illustration of the classic everyday blazer",
     "price": 79,
     "fit": "Relaxed fit",
     "care": "Wash gently and follow the garment care label."
