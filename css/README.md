@@ -1,4 +1,4 @@
-# The Style Edit
+# The Curated Closet
 Option C: fictional fashion catalogue. Open index.html using VS Code Live Server.
 
 Features: eight data-driven cards, detail links, saved items and dark mode persisted locally, search, category and saved filters, read more, FAQ, mobile drawer, character counter and browser form validation. The contact form is a demo and sends no data.
