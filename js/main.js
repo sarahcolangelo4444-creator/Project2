@@ -20,9 +20,59 @@ function syncSaved() {
     btn.setAttribute('aria-pressed', saved);
   });
 }
-// Generate one card from trusted catalogue data.
+// Generate one product card from the catalogue data.
 function cardHTML(item) {
-  return `<div class="col-12 md:col-6 lg:col-3"><article class="card h-100 d-flex flex-column"><img src="${item.image}" alt="${item.alt}"><div class="card-body d-flex flex-column"><span class="eyebrow">${item.category}</span><h3>${item.title}</h3><strong>$${item.price} CAD</strong><p>${item.description}</p><div class="card-actions mt-auto"><a class="btn-solid theme-primary" href="detail.html?id=${item.id}" aria-label="Details for ${item.title}">Details</a><button class="save-btn" data-id="${item.id}" aria-label="Save ${item.title}" aria-pressed="false">Save</button></div></div></article></div>`;
+    return `
+        <div class="col-12 md:col-6 lg:col-3">
+
+            <article class="card h-100 d-flex flex-column">
+
+                <!-- Product Image -->
+                <img
+                    src="${item.image}"
+                    alt="${item.alt}">
+
+                <!-- Product Information -->
+                <div class="card-body d-flex flex-column">
+
+                    <span class="eyebrow">
+                        ${item.category}
+                    </span>
+
+                    <h3>${item.title}</h3>
+
+                    <strong>$${item.price} CAD</strong>
+
+                    <p>${item.description}</p>
+
+                    <!-- Product Action Buttons -->
+                    <div class="card-actions mt-auto">
+
+                        <!-- Product Details Link -->
+                        <a
+                            class="btn-solid theme-primary"
+                            href="detail.html?id=${item.id}"
+                            aria-label="Details for ${item.title}">
+                            Details
+                        </a>
+
+                        <!-- Save Product Button -->
+                        <button
+                            class="save-btn"
+                            data-id="${item.id}"
+                            aria-label="Save ${item.title}"
+                            aria-pressed="false">
+                            Save
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+    `;
 }
 const cards = document.querySelector('#cards');
 // Filter and redraw the catalogue using current controls.

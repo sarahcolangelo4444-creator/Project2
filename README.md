@@ -1,12 +1,42 @@
 # The Curated Closet 
-Option C: fictional fashion brand catalogue.
 
-Features: eight data-driven cards, detail links, saved items and dark mode persisted locally, search, category and saved filters, read more, FAQ, mobile drawer, character counter and browser form validation. The contact form is a demo and sends no data.
+## Theme
 
-Image credits: original simple garment illustrations generated with AI-assisted code; no third-party photographs. Prices and products are fictional.
+Option C: Fictional Fashion Brand Catalogue.
 
-AI statement: I used AI for coding assistance and to clarify concepts to ensure proper execution of instruction. 
+The Curated Closet is a responsive fashion catalogue featuring
+a collection of timeless, everyday wardrobe essentials. The
+website uses a neutral colour palette and minimalist design
+to create a cohesive and user-friendly shopping experience.
 
-Bootstrap: uses the course-provided Bootstrap v6.0.0-alpha.1 CSS and ES module bundle, stored locally. Custom CSS supplies the visual theme and hybrid layouts. The mobile drawer uses Bootstrap data attributes. Browser testing remains to be completed.
+## Features
 
-Publish via GitHub Pages after making and documenting at least ten genuine incremental commits. Submit repository, live URL and Figma link. Test at 390, 768, 1200px and with keyboard.
+- Eight dynamically generated product cards.
+- Individual product detail pages.
+- Dark and light mode toggle.
+- Saved items and live saved counter.
+- Persistent saved items and theme using localStorage.
+- Live product search.
+- Category and saved-only filters.
+- Read more and show less functionality.
+- Expandable FAQ sections.
+- Responsive mobile navigation drawer.
+- Contact form with browser validation.
+- Live message character counter.
+- Demo form submission confirmation.
+
+The website uses the course-provided Bootstrap 6
+(v6.0.0-alpha.1) alongside custom CSS Grid and Flexbox layouts.
+
+The contact form is for demonstration purposes only and
+does not transmit any personal information.
+
+## Image Credits
+
+All garment illustrations are original SVG illustrations
+generated using AI-assisted code. No third-party photographs
+are used. All products and prices are fictional.
+
+## AI Statement
+
+I used AI for coding assistance, and clarification of course concepts, and guidance on implementing and reviewing the project requirements.

@@ -22,8 +22,6 @@
 }
 
 
-
-
 [data-bs-theme="dark"] {
     --paper: #211c19;
     --surface: #302824;
@@ -344,6 +342,15 @@ footer {
 
 .footer-flex {
     justify-content: space-between;
+}
+
+
+.btn-solid.theme-primary {
+    color: #fff;
+}
+
+[data-bs-theme="dark"] .btn-solid.theme-primary {
+    color: #211c19;
 }
 
 
